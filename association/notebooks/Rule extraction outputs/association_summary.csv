@@ -1,0 +1,8 @@
+Metric,Value
+Minimum Support,0.05
+Minimum Confidence,0.5
+Minimum Lift,1.2
+Max itemset length,2.0
+Frequent Itemsets,4968.0
+Association Rules,2568.0
+Best Rules,2568.0

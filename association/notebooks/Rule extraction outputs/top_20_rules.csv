@@ -1,0 +1,21 @@
+If the user likes,Recommend,support,confidence,lift
+Wallace & Gromit: The Wrong Trousers,Wallace & Gromit: A Close Shave,0.053,0.706,11.496
+Wallace & Gromit: A Close Shave,Wallace & Gromit: The Wrong Trousers,0.053,0.857,11.496
+Guardians of the Galaxy,"Avengers, The",0.057,0.743,8.914
+"Avengers, The",Guardians of the Galaxy,0.057,0.684,8.914
+Harry Potter and the Goblet of Fire,Harry Potter and the Chamber of Secrets,0.05,0.697,8.364
+Harry Potter and the Chamber of Secrets,Harry Potter and the Goblet of Fire,0.05,0.605,8.364
+Hot Fuzz,Shaun of the Dead,0.059,0.75,7.773
+Shaun of the Dead,Hot Fuzz,0.059,0.614,7.773
+Harry Potter and the Chamber of Secrets,Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone),0.068,0.816,7.75
+Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone),Harry Potter and the Chamber of Secrets,0.068,0.646,7.75
+"Sound of Music, The",Mary Poppins,0.055,0.676,7.515
+Mary Poppins,"Sound of Music, The",0.055,0.61,7.515
+Spider-Man 2,Spider-Man,0.057,0.765,7.265
+Spider-Man,Spider-Man 2,0.057,0.542,7.265
+Harry Potter and the Prisoner of Azkaban,Harry Potter and the Goblet of Fire,0.053,0.5,6.909
+Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone),Harry Potter and the Goblet of Fire,0.053,0.5,6.909
+Harry Potter and the Goblet of Fire,Harry Potter and the Prisoner of Azkaban,0.053,0.727,6.909
+Harry Potter and the Goblet of Fire,Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone),0.053,0.727,6.909
+Harry Potter and the Chamber of Secrets,Harry Potter and the Prisoner of Azkaban,0.059,0.711,6.75
+Harry Potter and the Prisoner of Azkaban,Harry Potter and the Chamber of Secrets,0.059,0.562,6.75
