@@ -1,0 +1,5 @@
+Metric,Value
+Precision@10,0.21754385964912284
+Recall@10,0.20560807381381385
+Hit Rate@10,0.8333333333333334
+Recommendation Coverage,1.0

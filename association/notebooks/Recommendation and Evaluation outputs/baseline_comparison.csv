@@ -1,0 +1,4 @@
+Metric,Popularity Baseline,Apriori Rules
+Precision@10,0.157,0.218
+Recall@10,0.126,0.206
+Hit Rate@10,0.64,0.833
