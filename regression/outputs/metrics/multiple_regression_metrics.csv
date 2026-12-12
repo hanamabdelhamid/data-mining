@@ -1,0 +1,2 @@
+model,n_features,MSE,RMSE,R2,R2_train
+Multiple Linear Regression (forecast next 10 min),27,3804.8063176475416,61.68311209437751,0.540218715358248,0.5809122132958053
